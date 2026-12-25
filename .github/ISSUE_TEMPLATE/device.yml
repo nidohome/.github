@@ -1,0 +1,33 @@
+name: Device
+description: A device or brand that Nido should support, or a test report
+labels: [enhancement]
+body:
+  - type: input
+    id: model
+    attributes:
+      label: Brand and exact model
+      placeholder: Shelly Plus 1
+    validations:
+      required: true
+  - type: dropdown
+    id: state
+    attributes:
+      label: What about it?
+      options:
+        - Works with Nido
+        - Nido finds it, but something is wrong
+        - Nido does not find it
+        - Nido has no plugin for it yet
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: What works, what doesn't? For new devices, a link to the documentation of its local API helps.
+  - type: checkboxes
+    id: test
+    attributes:
+      label: Testing
+      options:
+        - label: I have this device and can test a plugin.

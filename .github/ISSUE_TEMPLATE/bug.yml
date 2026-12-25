@@ -1,0 +1,56 @@
+name: Bug
+description: Something doesn't work the way it should
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Found a security problem? Please don't report it here, use **Security › Report a vulnerability** instead.
+        Remove passwords, tokens, addresses and private photos before you paste anything.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: And what did you expect instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we reproduce it?
+      placeholder: |
+        1. Open …
+        2. Tap …
+        3. …
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Nido version
+      description: You find it in the admin area under Settings.
+      placeholder: 0.1.0
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where does your Nido server run?
+      options:
+        - NAS (Docker)
+        - Linux (Docker)
+        - Mac
+        - From source
+        - I'm not sure
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Devices involved
+      description: The exact model of the NAS, lamp, lock, phone or browser, if it matters.
+      placeholder: Synology DS923+, Shelly Plus 1, Safari on iPhone
+  - type: textarea
+    id: log
+    attributes:
+      label: Log or screenshots

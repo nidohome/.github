@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Question or problem with the setup
+    url: https://discord.gg/mFAbaxENmp
+    about: Ask on Discord, that's usually faster.
+  - name: Documentation
+    url: https://nidohome.org/en/docs/
+    about: Installation, devices, photos, access on the go and troubleshooting.
